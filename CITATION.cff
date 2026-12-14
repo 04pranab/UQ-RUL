@@ -1,8 +1,38 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite it as below."
-title: "UQ-RUL: Uncertainty-aware remaining useful life prediction on C-MAPSS"
+message: "If you use UQ-RUL in research, software, teaching, or benchmarking, please cite the exact version you used. For an archived release, prefer its Zenodo version DOI once available."
+title: "UQ-RUL: Uncertainty-Aware Remaining Useful Life Prediction on NASA C-MAPSS"
+abstract: >-
+  UQ-RUL is a reproducible research benchmark for remaining useful life
+  prediction using the NASA C-MAPSS turbofan engine degradation simulation
+  datasets FD001, FD002, FD003, and FD004. It compares classical regression
+  methods, temporal neural networks, and a Condition-Aware Probabilistic
+  Temporal Network (CAPTN), and evaluates point-prediction accuracy,
+  predictive uncertainty, calibration, conformal recalibration, selective
+  prediction, ablations, and robustness under an engine-level validation
+  protocol.
 authors:
   - family-names: "Mohanty"
     given-names: "Om Pranab"
-    affiliation: "Department of Mathematics and Computer Science (DMACS), Sri Sathya Sai Institute of Higher Learning"
+    affiliation: "Department of Mathematics and Computer Science (DMACS), Sri Sathya Sai Institute of Higher Learning, India"
+    orcid: "https://orcid.org/0009-0002-1773-971X"
 version: "1.0.0"
+date-released: "2026-12-14"
+license: "MIT"
+repository-code: "https://github.com/04pranab/UQ-RUL"
+url: "https://github.com/04pranab/UQ-RUL/releases/tag/v1.0.0"
+keywords:
+  - "Remaining useful life"
+  - "RUL prediction"
+  - "NASA C-MAPSS"
+  - "Turbofan engine"
+  - "Predictive maintenance"
+  - "Prognostics and health management"
+  - "Uncertainty quantification"
+  - "Predictive uncertainty"
+  - "Deep learning"
+  - "Machine learning"
+  - "Time-series regression"
+  - "Condition monitoring"
+  - "Conformal prediction"
+  - "Model calibration"
+  - "Reproducible research"
