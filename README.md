@@ -1,70 +1,144 @@
 # UQ-RUL
 
-Uncertainty-aware remaining useful life (RUL) prediction on the NASA C-MAPSS turbofan data (FD001–FD004). The project compares classical and temporal deep-learning models under a leakage-controlled protocol, evaluates a probabilistic condition-aware network (CAPTN) with ensemble uncertainty, and analyses calibration, conformal recalibration, abstention and robustness.
+**Uncertainty-aware remaining useful life (RUL) prediction for NASA C-MAPSS turbofan engines.**
 
-## Summary of findings
+UQ-RUL is a research benchmark comparing classical regression methods, temporal neural networks, and a condition-aware probabilistic model on the four NASA C-MAPSS subsets (FD001–FD004). It evaluates point-prediction accuracy, uncertainty estimation, calibration, conformal recalibration, selective prediction, ablations, and robustness.
 
-- Gradient boosting (FD001, FD002) and a GRU (FD003, FD004) give the lowest official test RMSE. CAPTN does not outperform them.
-- Over five seeds, CAPTN is significantly worse than a GRU on FD001 and FD004. The frozen validation rule selects the GRU on FD001 and FD004.
-- Operating-condition normalisation and the RUL cap affect accuracy more than architecture.
-- Ensemble 90% intervals reach nominal coverage only on FD001. Split-conformal recalibration narrows but does not close the gap on FD002–FD004.
-- Withholding the 50% of engines with the highest predicted uncertainty lowers RMSE on the remainder on all four subsets.
+[![Release](https://img.shields.io/badge/release-v1.0.0-blue)](https://github.com/04pranab/UQ-RUL/releases/tag/v1.0.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Numbers are in `reports/results.md`.
+## Research question
 
-## Repository layout
+Do uncertainty-aware temporal neural networks improve turbofan RUL prediction over classical machine-learning and simpler neural baselines, and are their uncertainty estimates reliable under the evaluated conditions?
 
-| Path | Content |
+The proposed **Condition-Aware Probabilistic Temporal Network (CAPTN)** combines sensor attention, operating-condition information, multi-scale temporal convolutions, dilated residual blocks, a GRU, and probabilistic output heads.
+
+## Main findings
+
+The results do not support a general claim that a more complex uncertainty-aware model is more accurate.
+
+- Gradient Boosting gives the lowest single-run official test RMSE on FD001 and FD002; GRU gives the lowest on FD003 and FD004.
+- CAPTN does not achieve the lowest single-run test RMSE on any subset.
+- In the five-seed comparisons on FD001 and FD004, the CAPTN NLL variant has higher test RMSE than GRU. The paired, Holm-adjusted t-test p-values are 0.0011 and 0.0178, respectively.
+- Operating-condition normalisation substantially improves the gradient-boosting validation probe on multi-regime subsets FD002 and FD004.
+- The combined ensemble uncertainty gives near-nominal 90% interval coverage on FD001, but under-covers on FD002–FD004. Conformal recalibration improves coverage on some subsets without consistently reaching the nominal level.
+- Retaining the 50% of test engines with the lowest predicted uncertainty reduces RMSE on the retained subset for all four datasets. This is a selective-prediction result, not evidence that uncertainty is calibrated or that rejected engines are safe to ignore.
+
+See [detailed results](reports/results.md) and [limitations](reports/limitations.md) for numerical evidence and qualifications.
+
+## Repository contents
+
+| Path | Purpose |
 |---|---|
-| `config.yaml` | Seeds, hyper-parameters and paths |
-| `data/` | Raw C-MAPSS files, processed data and metadata |
-| `notebooks/` | Notebooks 00–12 (see below) |
-| `scripts/conformal_analysis.py` | Conformal recalibration and abstention analysis |
-| `artifacts/` | Figures, tables, models, predictions, metrics, logs, metadata |
-| `reports/` | `final_report.md`, `methodology.md`, `results.md`, `limitations.md` |
-| `latex/` | Manuscript source |
+| config.yaml | Experiment configuration, seeds, training settings, and data paths |
+| requirements.txt | Python dependencies; install a compatible PyTorch build |
+| notebooks/ | Ordered notebooks 00–12 |
+| data/metadata/ | Dataset metadata |
+| data/processed/ | Processed-data location; generated data may need to be recreated |
+| artifacts/figures/ | Figures used by the reports |
+| artifacts/tables/ | Result tables and consolidated checks |
+| artifacts/metrics/ | Evaluation metrics |
+| artifacts/predictions/ | Prediction outputs |
+| artifacts/metadata/ | Run and model-selection metadata |
+| artifacts/experiment_logs/ | Experiment registry and logs |
+| reports/ | Final report, methodology, detailed results, and limitations |
 
-## Notebooks
+Raw C-MAPSS files and trained model checkpoints are not included. Model checkpoints and some regenerable outputs are excluded by .gitignore.
 
-| No. | Notebook |
+## Notebook workflow
+
+Run the notebooks in numerical order, from 00 to 12:
+
+| Notebook | Purpose |
 |---|---|
-| 00 | Project setup |
-| 01 | Dataset inspection |
-| 02 | Exploratory data analysis |
-| 03 | Preprocessing and feature engineering |
-| 04 | Classical baselines |
-| 05 | Temporal deep-learning baselines |
-| 06 | CAPTN |
-| 07 | Uncertainty estimation |
-| 08 | Ablation studies |
-| 09 | Robustness and generalisation |
-| 10 | Final evaluation on the official test engines |
-| 11 | Statistical analysis |
-| 12 | Visualisation and interpretability |
+| 00_project_setup.ipynb | Project setup and shared utilities |
+| 01_dataset_inspection.ipynb | Dataset structure and integrity inspection |
+| 02_exploratory_data_analysis.ipynb | Exploratory data analysis |
+| 03_preprocessing_and_feature_engineering.ipynb | Preprocessing and feature engineering |
+| 04_baseline_models.ipynb | Classical baseline models |
+| 05_temporal_deep_learning_models.ipynb | Temporal neural baselines |
+| 06_proposed_model.ipynb | CAPTN |
+| 07_uncertainty_estimation.ipynb | Predictive uncertainty and calibration |
+| 08_ablation_studies.ipynb | Ablation experiments |
+| 09_robustness_and_generalization.ipynb | Robustness and transfer experiments |
+| 10_final_evaluation.ipynb | Official test-engine evaluation |
+| 11_statistical_analysis.ipynb | Statistical comparisons |
+| 12_visualization_and_interpretability.ipynb | Visualisation and interpretability |
 
-Each notebook starts from a fresh kernel and depends on earlier notebooks only through files in `artifacts/` and `data/`. Shared utilities are a bootstrap cell repeated in each notebook (canonical copy in `00_project_setup.ipynb`).
+The notebooks share generated files through data/ and artifacts/. Start with a clean environment and execute the sequence in order; later notebooks may depend on outputs generated earlier.
 
-## Reproduction
+## Installation
+
+Python 3.10 or newer is recommended. Install a PyTorch build compatible with your operating system and hardware using the [official PyTorch installation selector](https://pytorch.org/get-started/locally/).
 
 ```bash
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt     # install a CUDA build of torch matching the driver
-cd notebooks && jupyter lab         # run 00 to 12 in order
-cd .. && python scripts/conformal_analysis.py
+git clone https://github.com/04pranab/UQ-RUL.git
+cd UQ-RUL
+
+python -m venv .venv
+source .venv/bin/activate
+
+# Install the PyTorch build appropriate for your machine first.
+pip install -r requirements.txt
+
+jupyter lab
 ```
 
-- Raw data: C-MAPSS (NASA Prognostics Data Repository) is in `data/raw/`. To use another copy, set `UQRUL_ZIP` to the path of `CMAPSSData.zip`.
-- Quick run: set `quick: true` in `config.yaml` (3 epochs, 2 seeds), run 05–12, then reset it to `false` and delete `artifacts/models/*.pt`, `artifacts/experiment_logs/registry.jsonl` and `artifacts/experiment_logs/history/`.
-- Training is resumable: finished runs are reloaded from `artifacts/models/`.
-- Model selection is frozen from validation results in notebook 10 (`artifacts/metadata/final_selection.json`) before any test prediction is evaluated.
-- Changed results are not overwritten; earlier versions are kept in `artifacts/experiment_logs/versions/`.
+On Windows, activate the environment with .venv\\Scripts\\activate.
 
-## Data notes
+## Dataset setup
 
-- The dataset documentation lists the FD004 trajectory counts the other way round; the files contain 249 training and 248 test engines and the RUL file has 248 rows. The files were used as found.
-- FD002 and FD004 have six operating regimes (silhouette analysis).
-- A data-driven sensor-trend rule selects the same 14 sensors as the usual literature set in all four subsets.
+The experiments use the **NASA C-MAPSS turbofan engine degradation simulation dataset**. Raw data are not redistributed in this repository. Obtain the dataset from the [NASA Prognostics Center of Excellence Data Repository](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/) and follow its applicable terms.
 
-## Citation and data
+The committed configuration expects the C-MAPSS text files under:
 
-The dataset is public: A. Saxena, K. Goebel, D. Simon, N. Eklund, "Damage propagation modeling for aircraft engine run-to-failure simulation", PHM 2008.
+```
+data/raw/CMAPSSData/
+```
+
+Create the directory and place the downloaded files there:
+
+```bash
+mkdir -p data/raw/CMAPSSData
+```
+
+Do not commit raw data unless redistribution is explicitly permitted. The repository excludes data/raw/ through .gitignore.
+
+## Reproducing the experiments
+
+1. Install the dependencies and configure PyTorch for your machine.
+2. Obtain C-MAPSS and place its files in data/raw/CMAPSSData/.
+3. Review config.yaml. The committed configuration uses quick: false, all four subsets, an RUL cap of 125 cycles, and a default input window of 30 cycles.
+4. Launch JupyterLab from the repository root and execute notebooks 00–12 in order.
+5. Consult [methodology.md](reports/methodology.md) for the protocol and [results.md](reports/results.md) for recorded outputs.
+
+The full configuration is computationally demanding, particularly for neural ensembles and repeated-seed experiments. Runtime depends on hardware, software versions, and available memory. Re-running on a different environment may produce numerical differences.
+
+## Evaluation protocol at a glance
+
+- Training and validation are split by engine, not by overlapping windows.
+- Preprocessing components are fitted using training engines only.
+- Validation data are used for model selection and calibration procedures described in the methodology.
+- Official test references are accessed after model selection is frozen.
+- Official test evaluation produces one prediction per test engine, at its final observed cycle.
+
+## Reports
+
+- [Final report](reports/final_report.md): study overview and conclusions.
+- [Methodology](reports/methodology.md): data protocol, models, training, uncertainty, and statistics.
+- [Results](reports/results.md): detailed quantitative results.
+- [Limitations](reports/limitations.md): scope and threats to validity.
+
+## Citation
+
+Cite the version you used. GitHub can read the machine-readable CITATION.cff file and display a suggested citation.
+
+> Mohanty, Om Pranab. (2026). *UQ-RUL: Uncertainty-aware remaining useful life prediction on C-MAPSS* (Version 1.0.0). GitHub. https://github.com/04pranab/UQ-RUL/releases/tag/v1.0.0
+
+Add the Zenodo DOI here after the archive has been created. No DOI is assigned by this repository itself.
+
+## Scope and license
+
+This benchmark studies simulated C-MAPSS trajectories. It does not establish performance on operational aircraft engines or certify a predictive-maintenance system for deployment. Interpret the findings alongside the limitations documented in [reports/limitations.md](reports/limitations.md).
+
+The repository is released under the [MIT License](LICENSE). This license does not override the terms applicable to the separately obtained NASA C-MAPSS dataset.
