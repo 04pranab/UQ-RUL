@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use UQ-RUL in research, software, teaching, or benchmarking, please cite the exact version you used. For an archived release, prefer its Zenodo version DOI once available."
+message: "If you use UQ-RUL in research, software, teaching, or benchmarking, please cite the exact version you used. For an archived release, use the archived Zenodo DOI when citing the deposited version."
 title: "UQ-RUL: Uncertainty-Aware Remaining Useful Life Prediction on NASA C-MAPSS"
 abstract: >-
   UQ-RUL is a reproducible research benchmark for remaining useful life
@@ -19,7 +19,8 @@ version: "1.0.0"
 date-released: "2026-12-14"
 license: "MIT"
 repository-code: "https://github.com/04pranab/UQ-RUL"
-url: "https://github.com/04pranab/UQ-RUL/releases/tag/v1.0.0"
+doi: "10.5281/zenodo.25185301"
+url: "https://zenodo.org/records/25185301"
 keywords:
   - "Remaining useful life"
   - "RUL prediction"
