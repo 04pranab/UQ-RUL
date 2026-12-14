@@ -5,6 +5,7 @@
 UQ-RUL is a research benchmark comparing classical regression methods, temporal neural networks, and a condition-aware probabilistic model on the four NASA C-MAPSS subsets (FD001–FD004). It evaluates point-prediction accuracy, uncertainty estimation, calibration, conformal recalibration, selective prediction, ablations, and robustness.
 
 [![Release](https://img.shields.io/badge/release-v1.0.0-blue)](https://github.com/04pranab/UQ-RUL/releases/tag/v1.0.0)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25185301.svg)](https://doi.org/10.5281/zenodo.25185301)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ## Research question
@@ -135,7 +136,7 @@ Please cite the **specific version** of UQ-RUL that you used. The preferred cita
 
 ### Recommended software citation
 
-Mohanty, O. P. (2026). *UQ-RUL: Uncertainty-Aware Remaining Useful Life Prediction on NASA C-MAPSS* (Version 1.0.0) [Computer software]. GitHub. https://github.com/04pranab/UQ-RUL/releases/tag/v1.0.0
+Mohanty, O. P. (2026). *UQ-RUL: Uncertainty-Aware Remaining Useful Life Prediction on NASA C-MAPSS*. Zenodo. https://doi.org/10.5281/zenodo.25185301
 
 ### BibTeX
 
@@ -146,7 +147,8 @@ Mohanty, O. P. (2026). *UQ-RUL: Uncertainty-Aware Remaining Useful Life Predicti
   year         = {2026},
   version      = {1.0.0},
   date         = {2026-12-14},
-  url          = {https://github.com/04pranab/UQ-RUL/releases/tag/v1.0.0},
+  doi          = {10.5281/zenodo.25185301},
+  url          = {https://doi.org/10.5281/zenodo.25185301},
   license      = {MIT},
   author_orcid = {https://orcid.org/0009-0002-1773-971X},
   type         = {Computer software}
@@ -155,9 +157,9 @@ Mohanty, O. P. (2026). *UQ-RUL: Uncertainty-Aware Remaining Useful Life Predicti
 
 ### DOI and archived citation
 
-The GitHub release is the versioned source-code release. Once the release has been archived through Zenodo, use the **version-specific Zenodo DOI** in formal publications and reference lists. The Zenodo concept DOI identifies the software across versions; the version DOI identifies the exact archived release. No DOI is stated here until Zenodo has minted it.
+The archived software record is available on [Zenodo](https://zenodo.org/records/25185301) with DOI [10.5281/zenodo.25185301](https://doi.org/10.5281/zenodo.25185301). Use this DOI when citing the archived record. The GitHub repository remains the development home and source-code location.
 
-If you use a later release, cite that release's version and DOI rather than citing v1.0.0. If you use the repository's moving default branch, include the access date and the commit hash in your methods or software references.
+For work that depends on a particular software snapshot, cite the exact Zenodo version record used. Zenodo assigns distinct DOIs to individual versions and a concept DOI to the version series; use the identifier displayed on the record that you actually consulted. If you use the moving default branch, also include the access date and commit hash in your methods or software references.
 
 ## Scope and license
 
