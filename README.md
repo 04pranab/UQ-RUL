@@ -84,7 +84,7 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
-On Windows, activate the environment with .venv\\Scripts\\activate.
+On Windows PowerShell, activate the environment with:\n\n```powershell\n.\\.venv\\Scripts\\Activate.ps1\n```
 
 ## Dataset setup
 
