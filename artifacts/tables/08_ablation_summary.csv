@@ -1,0 +1,33 @@
+subset,variant,group,n_seeds,RMSE mean,RMSE sd,ΔRMSE vs full (paired),seeds better than full,MAE mean,NASA score mean,NLL mean,params,train time (s),verdict
+FD001,full,reference,3,20.221,0.8,0,0,15.566,4341.281,6.208,82552,5.178,reference
+FD001,no sensor attention,component,3,19.789,0.805,-0.432,2,15.309,2948.941,5.433,81162,4.678,no clear effect
+FD001,no multi-scale,component,3,19.799,0.746,-0.422,3,14.691,3692.976,5.51,82552,4.574,no clear effect
+FD001,no dilated blocks,component,3,17.665,0.648,-2.556,3,13.544,1778.918,4.331,49612,3.72,component hurts
+FD001,no GRU (pooling),component,3,21.554,0.798,1.333,0,16.303,5273.738,6.399,61944,4.802,component helps
+FD001,no condition input,component,3,19.17,0.514,-1.051,2,14.76,3410.245,4.652,81892,4.126,component hurts
+FD001,no uncertainty head (MSE),objective,3,18.932,0.751,-1.289,3,14.346,2185.475,,82487,3.146,better than full
+FD001,+ degradation-consistency (λ=0.1),objective,3,19.305,0.531,-0.917,3,14.56,2821.673,5.631,82552,9.341,better than full
+FD001,window 20,window,3,21.519,0.985,1.298,0,16.19,11483.016,6.206,82552,4.96,worse than full
+FD001,window 40,window,3,18.88,0.254,-1.341,3,14.629,2429.9,5.431,82552,5.034,better than full
+FD001,window 50,window,3,18.199,1.337,-2.023,3,13.851,1776.806,5.179,82552,5.736,better than full
+FD001,sensors: all 21,sensors,3,20.615,0.415,0.394,1,15.634,4787.36,5.897,83651,4.551,inconclusive (within seed noise)
+FD001,sensors: non-constant,sensors,3,20.555,0.143,0.334,1,15.399,4145.695,7.248,82709,5.303,inconclusive (within seed noise)
+FD001,target: cap 100,target,3,20.979,0.512,0.758,0,15.659,2361.12,4.511,82552,4.555,inconclusive (within seed noise)
+FD001,target: cap 150,target,3,21.57,1.649,1.349,0,16.154,6107.372,7.494,82552,5.668,inconclusive (within seed noise)
+FD001,target: uncapped,target,3,26.784,3.105,6.563,0,20.28,23049.994,7.579,82552,6.449,worse than full
+FD004,full,reference,3,22.076,0.499,0,0,16.249,17834.519,8.87,82552,16.248,reference
+FD004,no sensor attention,component,3,22.101,0.26,0.026,1,16.503,14039.722,8.034,81162,14.118,no clear effect
+FD004,no multi-scale,component,3,22.117,0.747,0.041,2,16.404,15320.957,7.557,82552,13.401,no clear effect
+FD004,no dilated blocks,component,3,21.41,0.401,-0.666,3,15.72,12733.481,6.044,49612,10.621,component hurts
+FD004,no GRU (pooling),component,3,23.474,0.019,1.399,0,17.753,17696.902,8.913,61944,17.942,component helps
+FD004,no condition input,component,3,22.081,0.711,0.005,1,16.445,12739.663,7.634,81892,15.038,no clear effect
+FD004,no uncertainty head (MSE),objective,3,20.617,0.631,-1.459,3,15.929,8004.874,,82487,8.794,better than full
+FD004,+ degradation-consistency (λ=0.1),objective,3,21.767,0.684,-0.309,2,16.356,13833.343,6.248,82552,23.478,inconclusive (within seed noise)
+FD004,window 20,window,3,23.527,0.768,1.451,0,17.672,20298.95,5.259,82552,12.439,worse than full
+FD004,window 40,window,3,20.365,0.219,-1.711,3,15.137,9095.433,6.146,82552,15.962,better than full
+FD004,window 50,window,3,19.931,0.347,-2.145,3,14.874,8012.271,7.342,82552,18.009,better than full
+FD004,sensors: all 21,sensors,3,21.587,0.316,-0.488,2,16,12869.568,7.315,83651,13.788,inconclusive (within seed noise)
+FD004,sensors: non-constant,sensors,3,21.716,0.864,-0.36,2,16.184,13826.336,8.577,83023,16.527,inconclusive (within seed noise)
+FD004,target: cap 100,target,3,22.686,0.617,0.61,0,16.906,7403.317,6.623,82552,13.944,inconclusive (within seed noise)
+FD004,target: cap 150,target,3,25.244,0.95,3.169,0,18.157,41302.065,7.778,82552,14.482,worse than full
+FD004,target: uncapped,target,3,40.704,3.66,18.628,0,27.952,118546415.7,6.576,82552,15.23,worse than full

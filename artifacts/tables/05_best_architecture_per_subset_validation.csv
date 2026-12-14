@@ -1,0 +1,5 @@
+subset,model,val_cut_rmse_raw
+FD003,MLP,14.899
+FD001,GRU,15.898
+FD004,GRU,18.799
+FD002,MLP,19.631

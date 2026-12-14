@@ -1,0 +1,7 @@
+relation,model,RMSE,RMSE ratio vs target's within-subset model
+cross-condition,CAPTN,47.596,2.314
+cross-condition,GRU,24.974,1.394
+cross-condition+fault,CAPTN,45.567,2.19
+cross-condition+fault,GRU,33.661,1.927
+cross-fault,CAPTN,23.36,1.151
+cross-fault,GRU,27.424,1.593

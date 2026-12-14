@@ -1,0 +1,103 @@
+{
+  "project": "UQ-RUL",
+  "quick": false,
+  "seeds": {
+    "global": 42,
+    "multi": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "ablation": [
+      0,
+      1,
+      2
+    ],
+    "ensemble": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "paths": {
+    "raw": "data/raw/CMAPSSData",
+    "processed": "data/processed",
+    "metadata": "data/metadata",
+    "artifacts": "artifacts"
+  },
+  "datasets": [
+    "FD001",
+    "FD002",
+    "FD003",
+    "FD004"
+  ],
+  "dev_dataset": "FD001",
+  "challenge_dataset": "FD004",
+  "n_conditions": {
+    "FD001": 1,
+    "FD002": 6,
+    "FD003": 1,
+    "FD004": 6
+  },
+  "rul_cap": 125,
+  "window": {
+    "default": 30,
+    "candidates": [
+      15,
+      20,
+      30,
+      40,
+      50
+    ]
+  },
+  "preprocessing": {
+    "norm_mode": "condition",
+    "feature_set": "trend",
+    "trend_rho": 0.3,
+    "trend_snr": 2.0
+  },
+  "validation": {
+    "frac": 0.2,
+    "seed": 42,
+    "n_cuts": 15,
+    "horizon": 150
+  },
+  "training": {
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "epochs": 60,
+    "patience": 10,
+    "clip": 1.0,
+    "sched_factor": 0.5,
+    "sched_patience": 4,
+    "nll_warmup": 5,
+    "amp": false
+  },
+  "uncertainty": {
+    "levels": [
+      0.5,
+      0.8,
+      0.9,
+      0.95
+    ],
+    "ensemble_size": 5
+  },
+  "statistics": {
+    "datasets": [
+      "FD001",
+      "FD004"
+    ],
+    "bootstrap": 5000
+  },
+  "ablation": {
+    "datasets": [
+      "FD001",
+      "FD004"
+    ]
+  }
+}

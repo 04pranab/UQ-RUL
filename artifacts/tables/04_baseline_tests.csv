@@ -1,0 +1,44 @@
+test,passed
+synthetic: linear baseline recovers y=3x+1,True
+"FD001/linear: reloaded model reproduces saved predictions (max |diff| 4.89e-06 cycles, tolerance 0.05)",True
+FD001/linear: finite predictions & ordering preserved,True
+"FD001/rf: reloaded model reproduces saved predictions (max |diff| 4.98e-06 cycles, tolerance 0.05)",True
+FD001/rf: finite predictions & ordering preserved,True
+"FD001/hgb: reloaded model reproduces saved predictions (max |diff| 4.93e-06 cycles, tolerance 0.05)",True
+FD001/hgb: finite predictions & ordering preserved,True
+"FD001/svr: reloaded model reproduces saved predictions (max |diff| 4.94e-06 cycles, tolerance 0.05)",True
+FD001/svr: finite predictions & ordering preserved,True
+"FD001/mlp: reloaded model reproduces saved predictions (max |diff| 4.30e-05 cycles, tolerance 0.05)",True
+FD001/mlp: finite predictions & ordering preserved,True
+"FD002/linear: reloaded model reproduces saved predictions (max |diff| 4.99e-06 cycles, tolerance 0.05)",True
+FD002/linear: finite predictions & ordering preserved,True
+"FD002/rf: reloaded model reproduces saved predictions (max |diff| 5.00e-06 cycles, tolerance 0.05)",True
+FD002/rf: finite predictions & ordering preserved,True
+"FD002/hgb: reloaded model reproduces saved predictions (max |diff| 4.97e-06 cycles, tolerance 0.05)",True
+FD002/hgb: finite predictions & ordering preserved,True
+"FD002/svr: reloaded model reproduces saved predictions (max |diff| 4.99e-06 cycles, tolerance 0.05)",True
+FD002/svr: finite predictions & ordering preserved,True
+"FD002/mlp: reloaded model reproduces saved predictions (max |diff| 3.15e-05 cycles, tolerance 0.05)",True
+FD002/mlp: finite predictions & ordering preserved,True
+"FD003/linear: reloaded model reproduces saved predictions (max |diff| 4.88e-06 cycles, tolerance 0.05)",True
+FD003/linear: finite predictions & ordering preserved,True
+"FD003/rf: reloaded model reproduces saved predictions (max |diff| 4.97e-06 cycles, tolerance 0.05)",True
+FD003/rf: finite predictions & ordering preserved,True
+"FD003/hgb: reloaded model reproduces saved predictions (max |diff| 4.99e-06 cycles, tolerance 0.05)",True
+FD003/hgb: finite predictions & ordering preserved,True
+"FD003/svr: reloaded model reproduces saved predictions (max |diff| 4.96e-06 cycles, tolerance 0.05)",True
+FD003/svr: finite predictions & ordering preserved,True
+"FD003/mlp: reloaded model reproduces saved predictions (max |diff| 4.56e-05 cycles, tolerance 0.05)",True
+FD003/mlp: finite predictions & ordering preserved,True
+"FD004/linear: reloaded model reproduces saved predictions (max |diff| 4.99e-06 cycles, tolerance 0.05)",True
+FD004/linear: finite predictions & ordering preserved,True
+"FD004/rf: reloaded model reproduces saved predictions (max |diff| 4.99e-06 cycles, tolerance 0.05)",True
+FD004/rf: finite predictions & ordering preserved,True
+"FD004/hgb: reloaded model reproduces saved predictions (max |diff| 5.00e-06 cycles, tolerance 0.05)",True
+FD004/hgb: finite predictions & ordering preserved,True
+"FD004/svr: reloaded model reproduces saved predictions (max |diff| 4.99e-06 cycles, tolerance 0.05)",True
+FD004/svr: finite predictions & ordering preserved,True
+"FD004/mlp: reloaded model reproduces saved predictions (max |diff| 3.03e-05 cycles, tolerance 0.05)",True
+FD004/mlp: finite predictions & ordering preserved,True
+registry holds all baseline rows,True
+same features/targets/splits across baselines (identical window arrays),True

@@ -1,0 +1,5 @@
+,val_RMSE,val_RMSE,test_RMSE,test_RMSE,test_score,test_score
+,mean,std,mean,std,mean,std
+model,,,,,,
+CAPTN (NLL),19.844,1.098,18.382,0.679,895.869,112.607
+GRU,15.748,0.253,15.325,0.218,406.665,24.974

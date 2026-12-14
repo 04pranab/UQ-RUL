@@ -1,0 +1,7 @@
+test,passed
+CAPTN: transfer-matrix diagonal reproduces registry validation RMSE,True
+GRU: transfer-matrix diagonal reproduces registry validation RMSE,True
+noise=0 row reproduces the clean validation RMSE,True
+regime split partitions all cut windows,True
+regime hook removes every window ending in a held-out regime from training (and only those),True
+every transfer pair produced a finite RMSE,True

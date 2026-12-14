@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "UQ-RUL: Uncertainty-aware remaining useful life prediction on C-MAPSS"
+authors:
+  - family-names: "Mohanty"
+    given-names: "Om Pranab"
+    affiliation: "Department of Mathematics and Computer Science (DMACS), Sri Sathya Sai Institute of Higher Learning"
+version: "1.0.0"

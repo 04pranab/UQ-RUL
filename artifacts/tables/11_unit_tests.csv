@@ -1,0 +1,6 @@
+test,passed
+Holm adjustment is monotone and >= raw p,True
+paired-difference statistics on a toy example,True
+bootstrap CI contains the point estimate,True
+same seeds and engines for all compared models,True
+"one registry/checkpoint per (subset, model, seed)",True

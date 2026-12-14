@@ -1,0 +1,4 @@
+,FD001,FD002,FD003,FD004
+train_rows_at_cap,0.3941,0.3955,0.4943,0.4918
+test_ref_RUL>=cap,0.11,0.2201,0.15,0.2702
+test_ref_RUL_max,145,194,145,195

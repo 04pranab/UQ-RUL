@@ -1,0 +1,97 @@
+subset,variant,group,seed,rmse,mae,score,nll,n_params,train_time_s,exp_id
+FD001,full,reference,0,20.00241841,15.30979844,3713.672827,6.829076266,82552,5.424277067,FD001__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s0
+FD001,full,reference,1,21.10809857,16.22150809,6617.68707,5.344760993,82552,4.815892696,FD001__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s1
+FD001,full,reference,2,19.55289577,15.1666692,2692.483013,6.450302595,82552,5.293744087,FD001__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s2
+FD001,no sensor attention,component,0,19.09526568,14.59866578,3076.294753,5.841986496,81162,4.945325851,FD001__captn-noattn__L30_cap125_trend_condition_ops_gnll__sp42__s0
+FD001,no sensor attention,component,1,20.67142136,16.27592333,2972.899679,5.222965391,81162,4.582278967,FD001__captn-noattn__L30_cap125_trend_condition_ops_gnll__sp42__s1
+FD001,no sensor attention,component,2,19.59993112,15.05192927,2797.627126,5.234892336,81162,4.507224798,FD001__captn-noattn__L30_cap125_trend_condition_ops_gnll__sp42__s2
+FD001,no multi-scale,component,0,19.62206897,14.46674638,4642.530293,4.847419279,82552,4.314112902,FD001__captn-nomulti__L30_cap125_trend_condition_ops_gnll__sp42__s0
+FD001,no multi-scale,component,1,20.61786824,15.16963359,4234.904203,7.034235349,82552,5.427324295,FD001__captn-nomulti__L30_cap125_trend_condition_ops_gnll__sp42__s1
+FD001,no multi-scale,component,2,19.15810563,14.43633478,2201.494004,4.649336969,82552,3.980716944,FD001__captn-nomulti__L30_cap125_trend_condition_ops_gnll__sp42__s2
+FD001,no dilated blocks,component,0,18.28036485,13.78663104,1835.803409,4.807668916,49612,4.239793062,FD001__captn-nodil__L30_cap125_trend_condition_ops_gnll__sp42__s0
+FD001,no dilated blocks,component,1,17.72800863,13.86299572,1895.378342,4.118272759,49612,3.563098907,FD001__captn-nodil__L30_cap125_trend_condition_ops_gnll__sp42__s1
+FD001,no dilated blocks,component,2,16.98792169,12.98268422,1605.573131,4.066391501,49612,3.356822729,FD001__captn-nodil__L30_cap125_trend_condition_ops_gnll__sp42__s2
+FD001,no GRU (pooling),component,0,22.27622286,16.72268446,7921.463512,7.825672627,61944,5.195976973,FD001__captn-nogru__L30_cap125_trend_condition_ops_gnll__sp42__s0
+FD001,no GRU (pooling),component,1,21.68824837,16.74219338,4329.67119,4.962571641,61944,4.155578852,FD001__captn-nogru__L30_cap125_trend_condition_ops_gnll__sp42__s1
+FD001,no GRU (pooling),component,2,20.69672918,15.44277326,3570.080754,6.407406195,61944,5.05336237,FD001__captn-nogru__L30_cap125_trend_condition_ops_gnll__sp42__s2
+FD001,no condition input,component,0,19.25270197,14.64399964,5685.777397,4.642693962,81892,4.185804129,FD001__captn-nocond__L30_cap125_trend_condition_noops_gnll__sp42__s0
+FD001,no condition input,component,1,18.61921986,14.20167845,2029.028609,4.723237036,81892,4.273453474,FD001__captn-nocond__L30_cap125_trend_condition_noops_gnll__sp42__s1
+FD001,no condition input,component,2,19.63732247,15.43506202,2515.929045,4.589527581,81892,3.917999506,FD001__captn-nocond__L30_cap125_trend_condition_noops_gnll__sp42__s2
+FD001,no uncertainty head (MSE),objective,0,18.7719796,13.87805733,2047.77881,,82487,3.157214642,FD001__captn-mse__L30_cap125_trend_condition_ops_mse__sp42__s0
+FD001,no uncertainty head (MSE),objective,1,19.74981435,15.23612747,2562.869377,,82487,3.040994644,FD001__captn-mse__L30_cap125_trend_condition_ops_mse__sp42__s1
+FD001,no uncertainty head (MSE),objective,2,18.27368344,13.92382025,1945.775362,,82487,3.239238501,FD001__captn-mse__L30_cap125_trend_condition_ops_mse__sp42__s2
+FD001,+ degradation-consistency (λ=0.1),objective,0,19.76356422,15.18264666,3091.370325,6.629618561,82552,9.209793091,FD001__captn-cons0.1__L30_cap125_trend_condition_ops_gnll_c0.1__sp42__s0
+FD001,+ degradation-consistency (λ=0.1),objective,1,18.72227811,13.81239188,2238.479952,4.452815933,82552,8.730779648,FD001__captn-cons0.1__L30_cap125_trend_condition_ops_gnll_c0.1__sp42__s1
+FD001,+ degradation-consistency (λ=0.1),objective,2,19.42766437,14.68519887,3135.168829,5.811174419,82552,10.08311033,FD001__captn-cons0.1__L30_cap125_trend_condition_ops_gnll_c0.1__sp42__s2
+FD001,window 20,window,0,21.2225097,15.97390807,14661.65353,6.107157318,82552,4.403050661,FD001__captn-full__L20_cap125_trend_condition_ops_gnll__sp42__s0
+FD001,window 20,window,1,22.61811131,16.56657941,16139.57897,7.803573725,82552,5.796447754,FD001__captn-full__L20_cap125_trend_condition_ops_gnll__sp42__s1
+FD001,window 20,window,2,20.7162763,16.02990164,3647.814351,4.707354583,82552,4.680687666,FD001__captn-full__L20_cap125_trend_condition_ops_gnll__sp42__s2
+FD001,window 40,window,0,19.17286094,14.72245257,2799.400148,4.66142747,82552,4.398640156,FD001__captn-full__L40_cap125_trend_condition_ops_gnll__sp42__s0
+FD001,window 40,window,1,18.72906735,14.55757196,1985.032759,5.448822011,82552,4.893401384,FD001__captn-full__L40_cap125_trend_condition_ops_gnll__sp42__s1
+FD001,window 40,window,2,18.73832837,14.60588409,2505.267986,6.182976621,82552,5.810894728,FD001__captn-full__L40_cap125_trend_condition_ops_gnll__sp42__s2
+FD001,window 50,window,0,19.24555308,14.90481629,2144.756912,5.229920763,82552,5.124282598,FD001__captn-full__L50_cap125_trend_condition_ops_gnll__sp42__s0
+FD001,window 50,window,1,18.65769418,13.69467713,1801.979244,5.230585148,82552,5.467196703,FD001__captn-full__L50_cap125_trend_condition_ops_gnll__sp42__s1
+FD001,window 50,window,2,16.69251452,12.9525205,1383.680531,5.076613854,82552,6.617524385,FD001__captn-full__L50_cap125_trend_condition_ops_gnll__sp42__s2
+FD001,sensors: all 21,sensors,0,20.43001198,15.99175805,3192.905393,5.401451255,83651,4.258312941,FD001__captn-full__L30_cap125_all21_condition_ops_gnll__sp42__s0
+FD001,sensors: all 21,sensors,1,21.0912563,15.70551026,8085.664386,6.462817551,83651,4.63175559,FD001__captn-full__L30_cap125_all21_condition_ops_gnll__sp42__s1
+FD001,sensors: all 21,sensors,2,20.32481622,15.20384032,3083.510722,5.825250997,83651,4.762695074,FD001__captn-full__L30_cap125_all21_condition_ops_gnll__sp42__s2
+FD001,sensors: non-constant,sensors,0,20.67529723,15.4596661,3769.939018,8.043612607,82709,5.155006886,FD001__captn-full__L30_cap125_nonconstant_condition_ops_gnll__sp42__s0
+FD001,sensors: non-constant,sensors,1,20.39738769,15.2068018,4995.851236,6.110964441,82709,5.155857086,FD001__captn-full__L30_cap125_nonconstant_condition_ops_gnll__sp42__s1
+FD001,sensors: non-constant,sensors,2,20.59186242,15.53080467,3671.29489,7.589418388,82709,5.596692562,FD001__captn-full__L30_cap125_nonconstant_condition_ops_gnll__sp42__s2
+FD001,target: cap 100,target,0,20.41720675,15.16124617,2316.22504,4.686679509,82552,4.323292494,FD001__captn-full__L30_cap100_trend_condition_ops_gnll__sp42__s0
+FD001,target: cap 100,target,1,21.41976794,16.48365946,2421.302854,4.473778455,82552,4.640969515,FD001__captn-full__L30_cap100_trend_condition_ops_gnll__sp42__s1
+FD001,target: cap 100,target,2,21.10064909,15.3323178,2345.831781,4.371231369,82552,4.702228069,FD001__captn-full__L30_cap100_trend_condition_ops_gnll__sp42__s2
+FD001,target: cap 150,target,0,22.76633539,16.69249246,8988.102901,10.26168443,82552,6.529247522,FD001__captn-full__L30_cap150_trend_condition_ops_gnll__sp42__s0
+FD001,target: cap 150,target,1,22.25466241,16.76365274,6051.614927,6.583624684,82552,5.436073542,FD001__captn-full__L30_cap150_trend_condition_ops_gnll__sp42__s1
+FD001,target: cap 150,target,2,19.68917768,15.00503306,3282.399334,5.637738523,82552,5.039168835,FD001__captn-full__L30_cap150_trend_condition_ops_gnll__sp42__s2
+FD001,target: uncapped,target,0,29.47332043,22.36208732,31894.47979,9.287502738,82552,6.729511261,FD001__captn-full__L30_capnone_trend_condition_ops_gnll__sp42__s0
+FD001,target: uncapped,target,1,27.49222915,20.9001795,29894.94694,7.777183695,82552,6.415771723,FD001__captn-full__L30_capnone_trend_condition_ops_gnll__sp42__s1
+FD001,target: uncapped,target,2,23.38581432,17.57853795,7360.556161,5.672180105,82552,6.20280385,FD001__captn-full__L30_capnone_trend_condition_ops_gnll__sp42__s2
+FD004,full,reference,0,22.55699074,16.29967719,18020.40098,12.31393013,82552,19.08925152,FD004__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s0
+FD004,full,reference,1,22.10920148,16.47129257,16199.54116,7.336786969,82552,15.15378857,FD004__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s1
+FD004,full,reference,2,21.56077327,15.97731081,19283.61494,6.959580761,82552,14.50000572,FD004__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s2
+FD004,no sensor attention,component,0,21.89307015,16.33549859,12646.95001,8.074088642,81162,14.40135479,FD004__captn-noattn__L30_cap125_trend_condition_ops_gnll__sp42__s0
+FD004,no sensor attention,component,1,22.39288436,16.80904453,14884.44721,5.487442964,81162,11.57010555,FD004__captn-noattn__L30_cap125_trend_condition_ops_gnll__sp42__s1
+FD004,no sensor attention,component,2,22.01779609,16.36343898,14587.76867,10.53985411,81162,16.38399005,FD004__captn-noattn__L30_cap125_trend_condition_ops_gnll__sp42__s2
+FD004,no multi-scale,component,0,21.88325506,16.02504529,18512.77552,10.66423314,82552,15.58972263,FD004__captn-nomulti__L30_cap125_trend_condition_ops_gnll__sp42__s0
+FD004,no multi-scale,component,1,22.95271449,17.24387227,15407.358,5.357332594,82552,11.62785554,FD004__captn-nomulti__L30_cap125_trend_condition_ops_gnll__sp42__s1
+FD004,no multi-scale,component,2,21.51448818,15.94391421,12042.73661,6.650432167,82552,12.98452973,FD004__captn-nomulti__L30_cap125_trend_condition_ops_gnll__sp42__s2
+FD004,no dilated blocks,component,0,21.81854261,15.82035308,14349.12729,6.461655513,49612,10.74767017,FD004__captn-nodil__L30_cap125_trend_condition_ops_gnll__sp42__s0
+FD004,no dilated blocks,component,1,21.0161305,15.44976496,11577.49769,6.867072547,49612,12.19270349,FD004__captn-nodil__L30_cap125_trend_condition_ops_gnll__sp42__s1
+FD004,no dilated blocks,component,2,21.39503013,15.88939349,12273.81892,4.803036198,49612,8.922756672,FD004__captn-nodil__L30_cap125_trend_condition_ops_gnll__sp42__s2
+FD004,no GRU (pooling),component,0,23.48843753,17.81697239,17024.9712,9.450614224,61944,17.05552197,FD004__captn-nogru__L30_cap125_trend_condition_ops_gnll__sp42__s0
+FD004,no GRU (pooling),component,1,23.45221888,17.64996162,19964.6846,8.644059531,61944,20.8264761,FD004__captn-nogru__L30_cap125_trend_condition_ops_gnll__sp42__s1
+FD004,no GRU (pooling),component,2,23.48247429,17.79302383,16101.04915,8.644632925,61944,15.94377923,FD004__captn-nogru__L30_cap125_trend_condition_ops_gnll__sp42__s2
+FD004,no condition input,component,0,21.28091142,15.95868923,11952.76428,7.657571733,81892,16.71660829,FD004__captn-nocond__L30_cap125_trend_condition_noops_gnll__sp42__s0
+FD004,no condition input,component,1,22.32367893,16.36723263,13810.7207,6.119159583,81892,12.17289281,FD004__captn-nocond__L30_cap125_trend_condition_noops_gnll__sp42__s1
+FD004,no condition input,component,2,22.63850407,17.01026566,12455.50464,9.125003935,81892,16.22323775,FD004__captn-nocond__L30_cap125_trend_condition_noops_gnll__sp42__s2
+FD004,no uncertainty head (MSE),objective,0,21.33558026,16.3057878,8821.613456,,82487,8.694881678,FD004__captn-mse__L30_cap125_trend_condition_ops_mse__sp42__s0
+FD004,no uncertainty head (MSE),objective,1,20.35772936,15.56799435,8776.050499,,82487,9.179388523,FD004__captn-mse__L30_cap125_trend_condition_ops_mse__sp42__s1
+FD004,no uncertainty head (MSE),objective,2,20.15623319,15.91300915,6416.957307,,82487,8.507534504,FD004__captn-mse__L30_cap125_trend_condition_ops_mse__sp42__s2
+FD004,+ degradation-consistency (λ=0.1),objective,0,21.96104712,16.77412719,12091.188,7.583662345,82552,25.78520036,FD004__captn-cons0.1__L30_cap125_trend_condition_ops_gnll_c0.1__sp42__s0
+FD004,+ degradation-consistency (λ=0.1),objective,1,21.00660282,15.80412737,11203.77838,5.028215272,82552,22.62085342,FD004__captn-cons0.1__L30_cap125_trend_condition_ops_gnll_c0.1__sp42__s1
+FD004,+ degradation-consistency (λ=0.1),objective,2,22.33228337,16.4887766,18205.06236,6.132606082,82552,22.02925444,FD004__captn-cons0.1__L30_cap125_trend_condition_ops_gnll_c0.1__sp42__s2
+FD004,window 20,window,0,22.92879885,17.00842308,17938.75055,5.232699792,82552,12.3812983,FD004__captn-full__L20_cap125_trend_condition_ops_gnll__sp42__s0
+FD004,window 20,window,1,24.39313637,18.16527417,25797.66714,5.516185988,82552,12.24895,FD004__captn-full__L20_cap125_trend_condition_ops_gnll__sp42__s1
+FD004,window 20,window,2,23.25950734,17.84109628,17160.43239,5.029521184,82552,12.687536,FD004__captn-full__L20_cap125_trend_condition_ops_gnll__sp42__s2
+FD004,window 40,window,0,20.14031373,15.07399168,7901.881186,5.026742024,82552,13.64335465,FD004__captn-full__L40_cap125_trend_condition_ops_gnll__sp42__s0
+FD004,window 40,window,1,20.37756394,15.19636802,9220.045111,7.695459625,82552,19.57404685,FD004__captn-full__L40_cap125_trend_condition_ops_gnll__sp42__s1
+FD004,window 40,window,2,20.57742259,15.14131494,10164.37159,5.717212147,82552,14.6693716,FD004__captn-full__L40_cap125_trend_condition_ops_gnll__sp42__s2
+FD004,window 50,window,0,19.81474031,14.70896518,7462.367157,8.843626816,82552,19.97511005,FD004__captn-full__L50_cap125_trend_condition_ops_gnll__sp42__s0
+FD004,window 50,window,1,20.32183206,14.97354342,8944.310554,7.580430629,82552,18.01274133,FD004__captn-full__L50_cap125_trend_condition_ops_gnll__sp42__s1
+FD004,window 50,window,2,19.65673811,14.93986903,7630.134636,5.600796549,82552,16.03909659,FD004__captn-full__L50_cap125_trend_condition_ops_gnll__sp42__s2
+FD004,sensors: all 21,sensors,0,21.23351059,15.62902091,10823.94581,5.949268534,83651,12.7910099,FD004__captn-full__L30_cap125_all21_condition_ops_gnll__sp42__s0
+FD004,sensors: all 21,sensors,1,21.68879325,16.14192162,14540.73999,6.825255277,83651,11.9108808,FD004__captn-full__L30_cap125_all21_condition_ops_gnll__sp42__s1
+FD004,sensors: all 21,sensors,2,21.84003079,16.23039847,13244.01942,9.169308972,83651,16.66274381,FD004__captn-full__L30_cap125_all21_condition_ops_gnll__sp42__s2
+FD004,sensors: non-constant,sensors,0,21.76333764,15.93155156,13788.70446,11.08116157,83023,21.04794741,FD004__captn-full__L30_cap125_nonconstant_condition_ops_gnll__sp42__s0
+FD004,sensors: non-constant,sensors,1,22.55513542,17.07374719,19214.74277,8.952305394,83023,15.07155728,FD004__captn-full__L30_cap125_nonconstant_condition_ops_gnll__sp42__s1
+FD004,sensors: non-constant,sensors,2,20.82932427,15.54664951,8475.561914,5.696794126,83023,13.46172643,FD004__captn-full__L30_cap125_nonconstant_condition_ops_gnll__sp42__s2
+FD004,target: cap 100,target,0,23.18636083,17.49384002,7668.901554,8.130603046,82552,15.12240267,FD004__captn-full__L30_cap100_trend_condition_ops_gnll__sp42__s0
+FD004,target: cap 100,target,1,22.87469534,16.99112984,7533.158714,4.758846365,82552,11.53448439,FD004__captn-full__L30_cap100_trend_condition_ops_gnll__sp42__s1
+FD004,target: cap 100,target,2,21.99662231,16.23198857,7007.890726,6.980063136,82552,15.17410588,FD004__captn-full__L30_cap100_trend_condition_ops_gnll__sp42__s2
+FD004,target: cap 150,target,0,25.97063277,18.4566506,48099.17739,9.873041444,82552,15.64844561,FD004__captn-full__L30_cap150_trend_condition_ops_gnll__sp42__s0
+FD004,target: cap 150,target,1,25.5928066,18.52060795,42717.40111,7.469144709,82552,14.82710862,FD004__captn-full__L30_cap150_trend_condition_ops_gnll__sp42__s1
+FD004,target: cap 150,target,2,24.16964052,17.49361859,33089.61549,5.990927874,82552,12.96942139,FD004__captn-full__L30_cap150_trend_condition_ops_gnll__sp42__s2
+FD004,target: uncapped,target,0,43.998524,30.83993758,327286188.6,7.57651621,82552,15.89243579,FD004__captn-full__L30_capnone_trend_condition_ops_gnll__sp42__s0
+FD004,target: uncapped,target,1,41.34970627,28.21807869,5316699.839,6.032907112,82552,15.0532341,FD004__captn-full__L30_capnone_trend_condition_ops_gnll__sp42__s1
+FD004,target: uncapped,target,2,36.7636283,24.79747363,23036358.75,6.119218725,82552,14.74472666,FD004__captn-full__L30_capnone_trend_condition_ops_gnll__sp42__s2

@@ -1,0 +1,5 @@
+subset,spearman_sigma_abs_err,rmse_all,rmse_most_certain_50pct,rmse_most_certain_20pct
+FD001,0.4915,17.3095,12.7353,5.0125
+FD002,0.2938,18.9729,14.3913,11.3896
+FD003,0.3877,13.8153,11.8712,15.7477
+FD004,0.4417,18.8151,13.8021,11.2969

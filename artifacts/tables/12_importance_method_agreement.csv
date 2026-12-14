@@ -1,0 +1,5 @@
+subset,"spearman(attention, permutation)","spearman(grad×input, permutation)"
+FD001,-0.222,0.187
+FD002,0.332,0.591
+FD003,0.169,0.451
+FD004,-0.029,0.363

@@ -1,0 +1,46 @@
+{
+  "defaults_used_by_models": {
+    "norm_mode": "condition",
+    "feature_set": "trend",
+    "window": 30,
+    "rul_cap": 125
+  },
+  "probe_mean_val_rmse_by_setting": {
+    "norm_mode": {
+      "condition": 17.436,
+      "global": 19.981,
+      "minmax": 20.014
+    },
+    "feature_set": {
+      "literature14": 17.436,
+      "trend": 17.436,
+      "all21": 17.439,
+      "nonconstant": 17.488
+    },
+    "window": {
+      "40": 16.169,
+      "50": 16.37,
+      "30": 17.549,
+      "20": 19.748,
+      "15": 21.473
+    },
+    "cap": {
+      "125": 17.549,
+      "150": 19.821,
+      "100": 20.067,
+      "None": 29.19
+    }
+  },
+  "rationale": {
+    "norm_mode": "condition-wise z-score removes the regime component (large eta^2, notebook 02); identical to global for FD001/FD003",
+    "feature_set": "data-driven 'trend' set; compared against all21/nonconstant/literature14 here and in notebook 08",
+    "window": "30 cycles default (all test engines in FD001-FD004 have >= 19 cycles; shorter ones are front-padded by repetition); alternatives in 05/08",
+    "rul_cap": "125 is the standard piecewise-linear target; capped/uncapped re-tested with the neural models in 08"
+  },
+  "split": {
+    "type": "engine-level, life-stratified",
+    "val_frac": 0.2,
+    "seed": 42,
+    "n_cuts_per_val_engine": 15
+  }
+}

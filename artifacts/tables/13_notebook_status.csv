@@ -1,0 +1,15 @@
+notebook,exists,code cells,markdown cells,outputs embedded,executed by author,result files present
+00_project_setup,True,10,11,True,True,True
+01_dataset_inspection,True,12,11,True,True,True
+02_exploratory_data_analysis,True,19,16,True,True,True
+03_preprocessing_and_feature_engineering,True,12,11,True,True,True
+04_baseline_models,True,9,7,True,True,True
+05_temporal_deep_learning_models,True,14,10,True,False,True
+06_proposed_model,True,13,9,True,False,True
+07_uncertainty_estimation,True,15,14,True,False,True
+08_ablation_studies,True,10,6,True,False,True
+09_robustness_and_generalization,True,10,8,True,False,True
+10_final_evaluation,True,13,10,True,False,True
+11_statistical_analysis,True,12,7,True,False,True
+12_visualization_and_interpretability,True,16,10,True,False,True
+13_research_report,True,7,8,True,True,True

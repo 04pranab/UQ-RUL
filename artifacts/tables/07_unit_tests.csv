@@ -1,0 +1,21 @@
+test,passed
+FD001: total variance = aleatoric + epistemic,True
+FD001: sigma finite & positive,True
+FD001: member predictions aligned in cut order,True
+FD001: cross-fit folds disjoint in engines,True
+FD002: total variance = aleatoric + epistemic,True
+FD002: sigma finite & positive,True
+FD002: member predictions aligned in cut order,True
+FD002: cross-fit folds disjoint in engines,True
+FD003: total variance = aleatoric + epistemic,True
+FD003: sigma finite & positive,True
+FD003: member predictions aligned in cut order,True
+FD003: cross-fit folds disjoint in engines,True
+FD004: total variance = aleatoric + epistemic,True
+FD004: sigma finite & positive,True
+FD004: member predictions aligned in cut order,True
+FD004: cross-fit folds disjoint in engines,True
+synthetic: correct sigma gives ~nominal 90% coverage,True
+synthetic: variance scaling recovers true sigma,True
+synthetic: over-confident sigma is detected (coverage << nominal),True
+calibration factors file written,True

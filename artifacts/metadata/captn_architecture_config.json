@@ -1,0 +1,30 @@
+{
+  "arch": "captn",
+  "default_config": {
+    "d_model": 60,
+    "gru_hidden": 64,
+    "dropout": 0.1,
+    "use_attn": true,
+    "use_multiscale": true,
+    "use_dilated": true,
+    "use_gru": true,
+    "use_cond": true
+  },
+  "loss": "gaussian_nll after nll_warmup MSE epochs",
+  "logvar_bounds_scaled": [
+    -10.0,
+    2.0
+  ],
+  "training": {
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "epochs": 60,
+    "patience": 10,
+    "clip": 1.0,
+    "sched_factor": 0.5,
+    "sched_patience": 4,
+    "nll_warmup": 5,
+    "amp": false
+  }
+}

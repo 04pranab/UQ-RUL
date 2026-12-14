@@ -1,0 +1,26 @@
+FD001 — components that help: ['no GRU (pooling)']
+FD001 — components that hurt: ['no dilated blocks', 'no condition input']
+FD001 — components with no clear effect: ['no sensor attention', 'no multi-scale']
+FD001 — no uncertainty head (MSE): ΔRMSE -1.29 → better than full
+FD001 — + degradation-consistency (λ=0.1): ΔRMSE -0.92 → better than full
+FD001 — window 20: ΔRMSE +1.30 → worse than full
+FD001 — window 40: ΔRMSE -1.34 → better than full
+FD001 — window 50: ΔRMSE -2.02 → better than full
+FD001 — sensors: all 21: ΔRMSE +0.39 → inconclusive (within seed noise)
+FD001 — sensors: non-constant: ΔRMSE +0.33 → inconclusive (within seed noise)
+FD001 — target: cap 100: ΔRMSE +0.76 → inconclusive (within seed noise)
+FD001 — target: cap 150: ΔRMSE +1.35 → inconclusive (within seed noise)
+FD001 — target: uncapped: ΔRMSE +6.56 → worse than full
+FD004 — components that help: ['no GRU (pooling)']
+FD004 — components that hurt: ['no dilated blocks']
+FD004 — components with no clear effect: ['no sensor attention', 'no multi-scale', 'no condition input']
+FD004 — no uncertainty head (MSE): ΔRMSE -1.46 → better than full
+FD004 — + degradation-consistency (λ=0.1): ΔRMSE -0.31 → inconclusive (within seed noise)
+FD004 — window 20: ΔRMSE +1.45 → worse than full
+FD004 — window 40: ΔRMSE -1.71 → better than full
+FD004 — window 50: ΔRMSE -2.14 → better than full
+FD004 — sensors: all 21: ΔRMSE -0.49 → inconclusive (within seed noise)
+FD004 — sensors: non-constant: ΔRMSE -0.36 → inconclusive (within seed noise)
+FD004 — target: cap 100: ΔRMSE +0.61 → inconclusive (within seed noise)
+FD004 — target: cap 150: ΔRMSE +3.17 → worse than full
+FD004 — target: uncapped: ΔRMSE +18.63 → worse than full

@@ -1,0 +1,14 @@
+{
+  "window_length": 30,
+  "stride": 1,
+  "padding": "front-pad by repeating first row, only for short test engines/cuts",
+  "rul_cap": 125,
+  "scale_for_nn_targets": "target / cap",
+  "train_window_sha256": {
+    "FD001": "2c5dff1e8fa57d78da8c14adce94c5143922647ba8525757b0c1ace2068a11f7",
+    "FD002": "49e00d76d3e45c94c1db35397c8e63fb0e47514ce896138f9ee59d9e7f1eba4e",
+    "FD003": "c345c99a86de04400b9c7e1dd7409cedde175455af10af5494316ca52633beb2",
+    "FD004": "db7787311aff297bbbcd401506373b5b53de4beb15dafa962a01fc9a1ce3d121"
+  },
+  "channels_default": "sensors of the 'trend' set (+3 operating settings for the CAPTN condition channels)"
+}

@@ -1,0 +1,54 @@
+{
+  "FD001": {
+    "ensemble_total_scale": 1.0137864576193834,
+    "single_aleatoric_scale": 2.8812095615141935,
+    "n_val_cut_points": 300,
+    "n_val_engines": 20,
+    "ensemble_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "FD002": {
+    "ensemble_total_scale": 0.8508084593208836,
+    "single_aleatoric_scale": 1.1243255018503144,
+    "n_val_cut_points": 780,
+    "n_val_engines": 52,
+    "ensemble_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "FD003": {
+    "ensemble_total_scale": 1.2050249246217086,
+    "single_aleatoric_scale": 0.9099157239356711,
+    "n_val_cut_points": 300,
+    "n_val_engines": 20,
+    "ensemble_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "FD004": {
+    "ensemble_total_scale": 1.0903497273598857,
+    "single_aleatoric_scale": 4.444079328737498,
+    "n_val_cut_points": 750,
+    "n_val_engines": 50,
+    "ensemble_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+test,passed
+CAPTN 'full' out_dim=1: shape,True
+CAPTN 'full' out_dim=1: all parameters receive gradients,True
+CAPTN 'full' out_dim=2: shape,True
+CAPTN 'full' out_dim=2: all parameters receive gradients,True
+CAPTN 'no sensor attention' out_dim=1: shape,True
+CAPTN 'no sensor attention' out_dim=1: all parameters receive gradients,True
+CAPTN 'no sensor attention' out_dim=2: shape,True
+CAPTN 'no sensor attention' out_dim=2: all parameters receive gradients,True
+CAPTN 'no multi-scale' out_dim=1: shape,True
+CAPTN 'no multi-scale' out_dim=1: all parameters receive gradients,True
+CAPTN 'no multi-scale' out_dim=2: shape,True
+CAPTN 'no multi-scale' out_dim=2: all parameters receive gradients,True
+CAPTN 'no dilated blocks' out_dim=1: shape,True
+CAPTN 'no dilated blocks' out_dim=1: all parameters receive gradients,True
+CAPTN 'no dilated blocks' out_dim=2: shape,True
+CAPTN 'no dilated blocks' out_dim=2: all parameters receive gradients,True
+CAPTN 'no GRU' out_dim=1: shape,True
+CAPTN 'no GRU' out_dim=1: all parameters receive gradients,True
+CAPTN 'no GRU' out_dim=2: shape,True
+CAPTN 'no GRU' out_dim=2: all parameters receive gradients,True
+CAPTN 'no condition input' out_dim=1: shape,True
+CAPTN 'no condition input' out_dim=1: all parameters receive gradients,True
+CAPTN 'no condition input' out_dim=2: shape,True
+CAPTN 'no condition input' out_dim=2: all parameters receive gradients,True
+"attention weights in (0,1) with shape (B, n_sensors)",True
+eval mode is deterministic,True
+use_cond=False ignores the operating-setting channels,True
+FiLM is zero-initialised (identity at start),True
+consistency hinge zero for decreasing mu,True
+consistency hinge positive for increasing mu,True
+all CAPTN checkpoints exist,True
+NLL phase present in training histories,True
+all predicted sigmas positive & finite,True

@@ -1,0 +1,30 @@
+test,passed
+mlp out_dim=1: output shape,True
+mlp out_dim=1: gradients reach every parameter,True
+mlp out_dim=2: output shape,True
+mlp out_dim=2: gradients reach every parameter,True
+lstm out_dim=1: output shape,True
+lstm out_dim=1: gradients reach every parameter,True
+lstm out_dim=2: output shape,True
+lstm out_dim=2: gradients reach every parameter,True
+gru out_dim=1: output shape,True
+gru out_dim=1: gradients reach every parameter,True
+gru out_dim=2: output shape,True
+gru out_dim=2: gradients reach every parameter,True
+cnn out_dim=1: output shape,True
+cnn out_dim=1: gradients reach every parameter,True
+cnn out_dim=2: output shape,True
+cnn out_dim=2: gradients reach every parameter,True
+tcn out_dim=1: output shape,True
+tcn out_dim=1: gradients reach every parameter,True
+tcn out_dim=2: output shape,True
+tcn out_dim=2: gradients reach every parameter,True
+Gaussian NLL minimal near the true sigma (0.1),True
+NLL gradient flows to the variance head,True
+logvar bounds respected,True
+checkpoint round-trip gives identical outputs,True
+"predict(): sigma positive, scaled to cycles",True
+parameter counts are small (< 1M) for a 4 GB GPU,True
+all architectures share the same split/window config,True
+validation cut prediction files align across architectures,True
+no checkpoint is missing,True

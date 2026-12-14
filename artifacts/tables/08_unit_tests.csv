@@ -1,0 +1,7 @@
+test,passed
+every variant has the same seeds on every subset,True
+every run has a checkpoint,True
+all RMSE values finite,True
+full-model rows identical to notebook-07 runs (same exp_id family),True
+the same validation split is used throughout,True
+no probabilistic run was restored from the MSE warm-up phase (best epoch > nll_warmup),True

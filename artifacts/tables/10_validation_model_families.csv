@@ -1,0 +1,105 @@
+fd,arch,variant,L,cap_key,feat_set,norm_mode,with_ops,loss,consist,split_seed,n_seeds,val_rmse,val_rmse_sd,val_score,seeds
+FD001,mlp,base,50,125,trend,condition,False,mse,0,42,1,15.13415795,,1097.112027,[0]
+FD001,tcn,base,50,125,trend,condition,False,mse,0,42,1,15.14047529,,1122.604539,[0]
+FD001,gru,base,40,125,trend,condition,False,mse,0,42,1,15.16126502,,998.5399429,[0]
+FD001,mlp,base,40,125,trend,condition,False,mse,0,42,1,15.40876675,,1145.581758,[0]
+FD001,gru,base,30,125,trend,condition,False,mse,0,44,1,15.45674586,,1188.506643,[0]
+FD001,tcn,base,40,125,trend,condition,False,mse,0,42,1,15.63346774,,1204.198172,[0]
+FD001,gru,base,50,125,trend,condition,False,mse,0,42,1,15.73192448,,1376.115736,[0]
+FD001,gru,lr0.003,30,125,trend,condition,False,mse,0,42,1,15.87426714,,1123.201685,[0]
+FD001,gru,base,30,125,trend,condition,False,mse,0,43,1,15.88986553,,1310.370238,[0]
+FD001,gru,lr0.0003,30,125,trend,condition,False,mse,0,42,1,15.95904142,,1208.453193,[0]
+FD001,gru,layers1,30,125,trend,condition,False,mse,0,42,1,16.02890032,,1225.921795,[0]
+FD001,gru,dropout0.3,30,125,trend,condition,False,mse,0,42,1,16.03683244,,1222.914068,[0]
+FD001,gru,base,30,125,trend,condition,False,mse,0,42,5,16.06020284,0.1121719231,1230.156353,"[0, 1, 2, 3, 4]"
+FD001,lstm,base,50,125,trend,condition,False,mse,0,42,1,16.074877,,1323.028872,[0]
+FD001,gru,dropout0.0,30,125,trend,condition,False,mse,0,42,1,16.13474176,,1311.025368,[0]
+FD001,gru,hidden128,30,125,trend,condition,False,mse,0,42,1,16.20950811,,1333.948571,[0]
+FD001,lstm,base,40,125,trend,condition,False,mse,0,42,1,16.2248468,,1274.434979,[0]
+FD001,gru,batch_size512,30,125,trend,condition,False,mse,0,42,1,16.22543717,,1275.268677,[0]
+FD001,gru,batch_size128,30,125,trend,condition,False,mse,0,42,1,16.23421491,,1397.226346,[0]
+FD001,tcn,batch_size128,30,125,trend,condition,False,mse,0,42,1,16.25015371,,1326.109085,[0]
+FD001,gru,dropout0.5,30,125,trend,condition,False,mse,0,42,1,16.30728971,,1288.6224,[0]
+FD001,tcn,batch_size512,30,125,trend,condition,False,mse,0,42,1,16.3291045,,1185.944893,[0]
+FD001,gru,hidden32,30,125,trend,condition,False,mse,0,42,1,16.32929819,,1447.01683,[0]
+FD001,tcn,dropout0.1,30,125,trend,condition,False,mse,0,42,1,16.39481005,,1415.147478,[0]
+FD001,gru,dropout0.1,30,125,trend,condition,False,mse,0,42,1,16.43524164,,1316.363131,[0]
+FD001,gru,layers3,30,125,trend,condition,False,mse,0,42,1,16.55138642,,1348.383975,[0]
+FD001,tcn,dropout0.3,30,125,trend,condition,False,mse,0,42,1,16.6274292,,1310.27991,[0]
+FD001,tcn,lr0.0003,30,125,trend,condition,False,mse,0,42,1,16.64984278,,1363.259652,[0]
+FD001,tcn,channels32,30,125,trend,condition,False,mse,0,42,1,16.85113479,,1347.526702,[0]
+FD001,lstm,base,30,125,trend,condition,False,mse,0,42,1,17.00478288,,1437.784942,[0]
+FD001,tcn,base,30,125,trend,condition,False,mse,0,42,5,17.15689124,0.2790636168,1485.97162,"[0, 1, 2, 3, 4]"
+FD001,tcn,lr0.003,30,125,trend,condition,False,mse,0,42,1,17.1749864,,1371.999846,[0]
+FD001,mlp,base,30,125,trend,condition,False,mse,0,42,1,17.23380237,,1880.366289,[0]
+FD001,tcn,levels5,30,125,trend,condition,False,mse,0,42,1,17.32164335,,1624.484236,[0]
+FD001,tcn,dropout0.5,30,125,trend,condition,False,mse,0,42,1,17.42784796,,1674.558738,[0]
+FD001,tcn,channels128,30,125,trend,condition,False,mse,0,42,1,17.59496471,,1461.04003,[0]
+FD001,captn,nodil,30,125,trend,condition,True,gnll,0,42,3,17.66543172,0.6484899604,1778.918294,"[0, 1, 2]"
+FD001,tcn,dropout0.0,30,125,trend,condition,False,mse,0,42,1,17.69830455,,1417.08865,[0]
+FD001,gru,base,20,125,trend,condition,False,mse,0,42,1,17.78116852,,1551.543893,[0]
+FD001,mlp,base,20,125,trend,condition,False,mse,0,42,1,17.99723448,,1831.777871,[0]
+FD001,tcn,levels3,30,125,trend,condition,False,mse,0,42,1,18.15055179,,1753.328118,[0]
+FD001,captn,full,50,125,trend,condition,True,gnll,0,42,3,18.19858726,1.337006301,1776.805562,"[0, 1, 2]"
+FD001,lstm,base,20,125,trend,condition,False,mse,0,42,1,18.25900438,,1725.35781,[0]
+FD001,captn,full,30,125,trend,condition,True,gnll,0,44,1,18.67490819,,6504.797854,[0]
+FD001,captn,mse,30,125,trend,condition,True,mse,0,42,5,18.86432463,0.5450972233,2323.37304,"[0, 1, 2, 3, 4]"
+FD001,tcn,base,20,125,trend,condition,False,mse,0,42,1,18.87500254,,2416.53088,[0]
+FD001,captn,full,40,125,trend,condition,True,gnll,0,42,3,18.88008555,0.2535932049,2429.900298,"[0, 1, 2]"
+FD001,captn,nocond,30,125,trend,condition,False,gnll,0,42,3,19.1697481,0.5140955557,3410.245017,"[0, 1, 2]"
+FD001,captn,cons0.1,30,125,trend,condition,True,gnll,0.1,42,3,19.30450223,0.5314563716,2821.673035,"[0, 1, 2]"
+FD001,gru,base,15,125,trend,condition,False,mse,0,42,1,19.34500602,,2359.784991,[0]
+FD001,mlp,base,15,125,trend,condition,False,mse,0,42,1,19.50989178,,2710.699365,[0]
+FD001,captn,full,30,125,trend,condition,True,gnll,0,42,5,19.78144274,0.8914893002,3783.498774,"[0, 1, 2, 3, 4]"
+FD001,captn,noattn,30,125,trend,condition,True,gnll,0,42,3,19.78887272,0.8048856298,2948.940519,"[0, 1, 2]"
+FD001,captn,nomulti,30,125,trend,condition,True,gnll,0,42,3,19.79934761,0.7458535394,3692.976167,"[0, 1, 2]"
+FD001,captn,cons1.0,30,125,trend,condition,True,gnll,1,42,1,19.95491766,,2467.019647,[0]
+FD001,lstm,base,15,125,trend,condition,False,mse,0,42,1,19.9670305,,2732.202431,[0]
+FD001,captn,full,30,125,nonconstant,condition,True,gnll,0,42,3,20.55484912,0.1426040589,4145.695048,"[0, 1, 2]"
+FD001,captn,full,30,125,all21,condition,True,gnll,0,42,3,20.6153615,0.4154797626,4787.360167,"[0, 1, 2]"
+FD001,tcn,base,15,125,trend,condition,False,mse,0,42,1,20.71241925,,4568.216236,[0]
+FD001,captn,full,30,125,trend,condition,True,gnll,0,43,1,20.85425195,,7519.662836,[0]
+FD001,captn,full,30,100,trend,condition,True,gnll,0,42,3,20.97920792,0.5121944942,2361.119892,"[0, 1, 2]"
+FD001,captn,full,20,125,trend,condition,True,gnll,0,42,3,21.51896577,0.9849663761,11483.01562,"[0, 1, 2]"
+FD001,captn,nogru,30,125,trend,condition,True,gnll,0,42,3,21.55373347,0.7982924068,5273.738485,"[0, 1, 2]"
+FD001,captn,full,30,150,trend,condition,True,gnll,0,42,3,21.57005849,1.648859235,6107.372387,"[0, 1, 2]"
+FD001,cnn,base,20,125,trend,condition,False,mse,0,42,1,23.38225979,,3113.810164,[0]
+FD001,cnn,base,15,125,trend,condition,False,mse,0,42,1,23.88174893,,3059.908637,[0]
+FD001,cnn,base,30,125,trend,condition,False,mse,0,42,5,24.06817493,1.577117259,3417.444426,"[0, 1, 2, 3, 4]"
+FD001,cnn,base,50,125,trend,condition,False,mse,0,42,1,24.07389915,,3361.234766,[0]
+FD001,cnn,base,40,125,trend,condition,False,mse,0,42,1,24.17766869,,3246.953674,[0]
+FD001,captn,full,30,-1,trend,condition,True,gnll,0,42,3,26.78378797,3.104971715,23049.99429,"[0, 1, 2]"
+FD002,mlp,base,30,125,trend,condition,False,mse,0,42,1,19.63129605,,7056.379989,[0]
+FD002,gru,base,30,125,trend,condition,False,mse,0,42,1,20.32070561,,7583.541659,[0]
+FD002,lstm,base,30,125,trend,condition,False,mse,0,42,1,20.47860993,,7912.142917,[0]
+FD002,tcn,base,30,125,trend,condition,False,mse,0,42,1,21.35141147,,8971.047744,[0]
+FD002,captn,full,30,125,trend,condition,True,gnll,0,42,5,21.80053172,0.9417501939,10386.17868,"[0, 1, 2, 3, 4]"
+FD002,cnn,base,30,125,trend,condition,False,mse,0,42,1,25.97998497,,12360.29832,[0]
+FD003,mlp,base,30,125,trend,condition,False,mse,0,42,1,14.89883093,,1024.729064,[0]
+FD003,gru,base,30,125,trend,condition,False,mse,0,42,1,15.15460806,,1150.2002,[0]
+FD003,lstm,base,30,125,trend,condition,False,mse,0,42,1,15.16000311,,1189.934477,[0]
+FD003,tcn,base,30,125,trend,condition,False,mse,0,42,1,15.25905657,,1175.995648,[0]
+FD003,captn,full,30,125,trend,condition,True,gnll,0,42,5,17.07088853,0.7638065811,1765.204198,"[0, 1, 2, 3, 4]"
+FD003,cnn,base,30,125,trend,condition,False,mse,0,42,1,22.80906487,,2721.431946,[0]
+FD004,gru,base,30,125,trend,condition,False,mse,0,42,5,18.69562211,0.146896736,6118.903655,"[0, 1, 2, 3, 4]"
+FD004,mlp,base,30,125,trend,condition,False,mse,0,42,1,18.90795988,,5344.55015,[0]
+FD004,lstm,base,30,125,trend,condition,False,mse,0,42,1,19.00012113,,6249.444146,[0]
+FD004,tcn,base,30,125,trend,condition,False,mse,0,42,5,19.85907297,0.2166835811,7936.512011,"[0, 1, 2, 3, 4]"
+FD004,captn,full,50,125,trend,condition,True,gnll,0,42,3,19.93110349,0.347480622,8012.270783,"[0, 1, 2]"
+FD004,captn,full,40,125,trend,condition,True,gnll,0,42,3,20.36510009,0.2188208144,9095.432629,"[0, 1, 2]"
+FD004,captn,cons1.0,30,125,trend,condition,True,gnll,1,42,1,20.53488778,,8215.002905,[0]
+FD004,captn,mse,30,125,trend,condition,True,mse,0,42,5,20.71719007,0.4747495722,8575.808438,"[0, 1, 2, 3, 4]"
+FD004,captn,nodil,30,125,trend,condition,True,gnll,0,42,3,21.40990108,0.401412706,12733.4813,"[0, 1, 2]"
+FD004,captn,full,30,125,all21,condition,True,gnll,0,42,3,21.58744488,0.3157060474,12869.56841,"[0, 1, 2]"
+FD004,captn,full,30,125,trend,condition,True,gnll,0,42,5,21.59437864,0.7533164216,14480.55513,"[0, 1, 2, 3, 4]"
+FD004,captn,full,30,125,nonconstant,condition,True,gnll,0,42,3,21.71593244,0.8638816334,13826.33638,"[0, 1, 2]"
+FD004,captn,cons0.1,30,125,trend,condition,True,gnll,0.1,42,3,21.76664443,0.6838870772,13833.34291,"[0, 1, 2]"
+FD004,captn,nocond,30,125,trend,condition,False,gnll,0,42,3,22.08103147,0.7105791921,12739.66321,"[0, 1, 2]"
+FD004,captn,noattn,30,125,trend,condition,True,gnll,0,42,3,22.1012502,0.2601480426,14039.72196,"[0, 1, 2]"
+FD004,captn,nomulti,30,125,trend,condition,True,gnll,0,42,3,22.11681924,0.747019343,15320.95671,"[0, 1, 2]"
+FD004,captn,full,30,100,trend,condition,True,gnll,0,42,3,22.68589283,0.6169312956,7403.316998,"[0, 1, 2]"
+FD004,captn,nogru,30,125,trend,condition,True,gnll,0,42,3,23.4743769,0.01941966479,17696.90165,"[0, 1, 2]"
+FD004,captn,full,20,125,trend,condition,True,gnll,0,42,3,23.52714752,0.7679808227,20298.95002,"[0, 1, 2]"
+FD004,cnn,base,30,125,trend,condition,False,mse,0,42,5,23.96458854,0.9466544575,8921.317667,"[0, 1, 2, 3, 4]"
+FD004,captn,full,30,150,trend,condition,True,gnll,0,42,3,25.24435996,0.9497128826,41302.06466,"[0, 1, 2]"
+FD004,captn,full,30,-1,trend,condition,True,gnll,0,42,3,40.70395286,3.66042034,118546415.7,"[0, 1, 2]"

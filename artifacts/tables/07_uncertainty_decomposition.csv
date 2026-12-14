@@ -1,0 +1,5 @@
+,mean sigma_aleatoric,mean sigma_epistemic,mean sigma_total,epistemic share of variance
+FD001,14.8918,5.1142,15.9378,0.1143
+FD002,20.9638,5.3514,21.8039,0.0727
+FD003,10.2158,4.9549,11.6423,0.1947
+FD004,15.3026,5.5823,16.5456,0.1292

@@ -1,0 +1,6 @@
+test,passed
+"attention arrays have (n_windows, n_sensors) shape in (0,1)",True
+permutation importance baseline equals the registry validation RMSE,True
+trajectory last-cycle prediction equals the final-evaluation prediction (test engine 1),True
+true-RUL trajectory ends at the reference RUL (capped),True
+figures exist,True

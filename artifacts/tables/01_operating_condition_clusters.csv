@@ -1,0 +1,5 @@
+subset,rounded_combos(1dp),silhouette_best_k,k_used_in_config,silhouette_at_best
+FD001,1,n/a (single point; op1/op2 jitter is noise),1,
+FD002,7,6,6,0.9971171169
+FD003,1,n/a (single point; op1/op2 jitter is noise),1,
+FD004,7,6,6,0.9970791955

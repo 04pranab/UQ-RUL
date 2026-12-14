@@ -1,0 +1,7 @@
+,parameters
+full,82552
+no sensor attention,81162
+no multi-scale,82552
+no dilated blocks,49612
+no GRU,61944
+no condition input,81892

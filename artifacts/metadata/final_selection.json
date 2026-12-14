@@ -1,0 +1,142 @@
+{
+  "frozen_at": "2026-12-14T09:40:03",
+  "rule": "lowest mean validation-cut RMSE (vs true RUL) among DL families, >=2 seeds preferred; no test data used",
+  "selection": {
+    "FD001": {
+      "validation_selected": {
+        "fd": "FD001",
+        "arch": "gru",
+        "variant": "base",
+        "L": 30,
+        "cap_key": 125.0,
+        "feat_set": "trend",
+        "norm_mode": "condition",
+        "with_ops": false,
+        "loss": "mse",
+        "consist": 0.0,
+        "split_seed": 42,
+        "n_seeds": 5,
+        "val_rmse": 16.060202836358602,
+        "exp_ids": [
+          "FD001__gru-base__L30_cap125_trend_condition_noops_mse__sp42__s1",
+          "FD001__gru-base__L30_cap125_trend_condition_noops_mse__sp42__s2",
+          "FD001__gru-base__L30_cap125_trend_condition_noops_mse__sp42__s3",
+          "FD001__gru-base__L30_cap125_trend_condition_noops_mse__sp42__s4",
+          "FD001__gru-base__L30_cap125_trend_condition_noops_mse__sp42__s0"
+        ]
+      },
+      "proposed_ensemble": {
+        "exp_ids": [
+          "FD001__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s3",
+          "FD001__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s4",
+          "FD001__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s0",
+          "FD001__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s1",
+          "FD001__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s2"
+        ],
+        "val_rmse_mean": 19.781442744499532
+      }
+    },
+    "FD002": {
+      "validation_selected": {
+        "fd": "FD002",
+        "arch": "captn",
+        "variant": "full",
+        "L": 30,
+        "cap_key": 125.0,
+        "feat_set": "trend",
+        "norm_mode": "condition",
+        "with_ops": true,
+        "loss": "gnll",
+        "consist": 0.0,
+        "split_seed": 42,
+        "n_seeds": 5,
+        "val_rmse": 21.800531719040656,
+        "exp_ids": [
+          "FD002__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s0",
+          "FD002__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s1",
+          "FD002__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s2",
+          "FD002__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s3",
+          "FD002__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s4"
+        ]
+      },
+      "proposed_ensemble": {
+        "exp_ids": [
+          "FD002__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s0",
+          "FD002__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s1",
+          "FD002__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s2",
+          "FD002__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s3",
+          "FD002__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s4"
+        ],
+        "val_rmse_mean": 21.800531719040656
+      }
+    },
+    "FD003": {
+      "validation_selected": {
+        "fd": "FD003",
+        "arch": "captn",
+        "variant": "full",
+        "L": 30,
+        "cap_key": 125.0,
+        "feat_set": "trend",
+        "norm_mode": "condition",
+        "with_ops": true,
+        "loss": "gnll",
+        "consist": 0.0,
+        "split_seed": 42,
+        "n_seeds": 5,
+        "val_rmse": 17.07088852790141,
+        "exp_ids": [
+          "FD003__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s0",
+          "FD003__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s1",
+          "FD003__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s2",
+          "FD003__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s3",
+          "FD003__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s4"
+        ]
+      },
+      "proposed_ensemble": {
+        "exp_ids": [
+          "FD003__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s0",
+          "FD003__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s1",
+          "FD003__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s2",
+          "FD003__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s3",
+          "FD003__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s4"
+        ],
+        "val_rmse_mean": 17.07088852790141
+      }
+    },
+    "FD004": {
+      "validation_selected": {
+        "fd": "FD004",
+        "arch": "gru",
+        "variant": "base",
+        "L": 30,
+        "cap_key": 125.0,
+        "feat_set": "trend",
+        "norm_mode": "condition",
+        "with_ops": false,
+        "loss": "mse",
+        "consist": 0.0,
+        "split_seed": 42,
+        "n_seeds": 5,
+        "val_rmse": 18.6956221061396,
+        "exp_ids": [
+          "FD004__gru-base__L30_cap125_trend_condition_noops_mse__sp42__s0",
+          "FD004__gru-base__L30_cap125_trend_condition_noops_mse__sp42__s1",
+          "FD004__gru-base__L30_cap125_trend_condition_noops_mse__sp42__s2",
+          "FD004__gru-base__L30_cap125_trend_condition_noops_mse__sp42__s3",
+          "FD004__gru-base__L30_cap125_trend_condition_noops_mse__sp42__s4"
+        ]
+      },
+      "proposed_ensemble": {
+        "exp_ids": [
+          "FD004__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s3",
+          "FD004__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s4",
+          "FD004__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s0",
+          "FD004__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s1",
+          "FD004__captn-full__L30_cap125_trend_condition_ops_gnll__sp42__s2"
+        ],
+        "val_rmse_mean": 21.594378635782896
+      }
+    }
+  }
+}

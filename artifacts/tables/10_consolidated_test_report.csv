@@ -1,0 +1,9 @@
+source,n_tests,n_passed,status
+03_pipeline_tests,82,82,all passed
+04_baseline_tests,43,43,all passed
+05_unit_tests,29,29,all passed
+06_unit_tests,33,33,all passed
+07_unit_tests,20,20,all passed
+08_unit_tests,6,6,all passed
+09_unit_tests,6,6,all passed
+10 (this notebook),42,42,all passed

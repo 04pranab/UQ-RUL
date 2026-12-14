@@ -1,0 +1,9 @@
+,subset,comparison,test mean ΔRMSE (seed-level),seed CI excludes 0,engine bootstrap CI excludes 0,validation ΔRMSE same sign,verdict
+0,FD001,CAPTN (NLL) − GRU,3.11,True,True,True,consistent advantage for the other model
+1,FD001,CAPTN (NLL) − TCN,2.05,True,True,True,consistent advantage for the other model
+2,FD001,CAPTN (NLL) − 1D-CNN,-3.223,True,True,True,consistent advantage for CAPTN
+3,FD001,"CAPTN (NLL) − CAPTN (MSE, no UQ head)",0.845,True,True,True,consistent advantage for the other model
+4,FD004,CAPTN (NLL) − GRU,1.671,True,True,True,consistent advantage for the other model
+5,FD004,CAPTN (NLL) − TCN,1.163,True,True,True,consistent advantage for the other model
+6,FD004,CAPTN (NLL) − 1D-CNN,-7.167,True,True,True,consistent advantage for CAPTN
+7,FD004,"CAPTN (NLL) − CAPTN (MSE, no UQ head)",0.138,False,False,True,no clear difference

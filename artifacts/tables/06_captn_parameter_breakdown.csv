@@ -1,0 +1,12 @@
+,parameters
+attn,1390
+embed,1080
+branches,18060
+bn0,120
+film,480
+dil,32940
+gru,24192
+latent,4160
+mu,65
+logvar,65
+TOTAL,82552

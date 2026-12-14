@@ -1,0 +1,5 @@
+,model,evaluation windows,n,RMSE,MAE,NASA score,mean sigma
+0,trained on all regimes,windows ending in SEEN regimes,454,22.518,16.105,12700.894,4.657
+1,trained on all regimes,windows ending in HELD-OUT regimes,296,22.617,16.598,5319.507,4.729
+2,trained without held-out regimes,windows ending in SEEN regimes,454,22.109,16.404,7488.01,11.758
+3,trained without held-out regimes,windows ending in HELD-OUT regimes,296,20.67,15.352,3688.291,11.542

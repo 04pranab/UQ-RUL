@@ -1,0 +1,7 @@
+{
+  "root": "/home/pranab/Downloads/UQ-RUL",
+  "raw_files_ok": true,
+  "torch_installed": true,
+  "device": "cuda",
+  "quick_mode": false
+}

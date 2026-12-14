@@ -1,0 +1,43 @@
+area,test,passed
+selection,selection: frozen before test evaluation,True
+selection,selection: built only from registry validation columns,True
+parsing,parsing: FD001 columns and counts,True
+alignment,alignment: FD001 per-engine table order & truth equal RUL file,True
+alignment,alignment: FD001 observed cycles = last test cycle per engine,True
+predictions,predictions: FD001 finite and aligned for every model,True
+uncertainty,uncertainty: FD001 sigma_total^2 = aleatoric^2 + epistemic^2,True
+leakage,leakage: FD001 checkpoint normaliser equals a fit on train-split engines only,True
+parsing,parsing: FD002 columns and counts,True
+alignment,alignment: FD002 per-engine table order & truth equal RUL file,True
+alignment,alignment: FD002 observed cycles = last test cycle per engine,True
+predictions,predictions: FD002 finite and aligned for every model,True
+uncertainty,uncertainty: FD002 sigma_total^2 = aleatoric^2 + epistemic^2,True
+leakage,leakage: FD002 checkpoint normaliser equals a fit on train-split engines only,True
+parsing,parsing: FD003 columns and counts,True
+alignment,alignment: FD003 per-engine table order & truth equal RUL file,True
+alignment,alignment: FD003 observed cycles = last test cycle per engine,True
+predictions,predictions: FD003 finite and aligned for every model,True
+uncertainty,uncertainty: FD003 sigma_total^2 = aleatoric^2 + epistemic^2,True
+leakage,leakage: FD003 checkpoint normaliser equals a fit on train-split engines only,True
+parsing,parsing: FD004 columns and counts,True
+alignment,alignment: FD004 per-engine table order & truth equal RUL file,True
+alignment,alignment: FD004 observed cycles = last test cycle per engine,True
+predictions,predictions: FD004 finite and aligned for every model,True
+uncertainty,uncertainty: FD004 sigma_total^2 = aleatoric^2 + epistemic^2,True
+leakage,leakage: FD004 checkpoint normaliser equals a fit on train-split engines only,True
+metrics,metrics: NASA score known values,True
+metrics,metrics: RMSE of the table equals recomputation,True
+model,model: forward pass shape,True
+loss,loss: finite NLL and gradients propagate to inputs' first layer,True
+checkpoint,checkpoint: reload reproduces saved validation predictions,True
+artifact,artifact: final_test_metrics.json exists,True
+artifact,artifact: final_selection.json exists,True
+artifact,artifact: 10_test_results_all_models.csv exists,True
+artifact,artifact: FD001__test_predictions_per_engine.csv exists,True
+artifact,artifact: FD002__test_predictions_per_engine.csv exists,True
+artifact,artifact: FD003__test_predictions_per_engine.csv exists,True
+artifact,artifact: FD004__test_predictions_per_engine.csv exists,True
+artifact,artifact: model_comparison_rmse.png exists,True
+artifact,artifact: test_uncertainty_intervals.png exists,True
+artifact,artifact: fd004_rul_predictions.png exists,True
+artifacts,artifacts: every checkpoint used in the final evaluation exists,True
