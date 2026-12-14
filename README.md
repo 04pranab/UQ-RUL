@@ -131,11 +131,33 @@ The full configuration is computationally demanding, particularly for neural ens
 
 ## Citation
 
-Cite the version you used. GitHub can read the machine-readable CITATION.cff file and display a suggested citation.
+Please cite the **specific version** of UQ-RUL that you used. The preferred citation metadata are maintained in [CITATION.cff](CITATION.cff), which GitHub reads to generate citation formats. The author identifier is [Om Pranab Mohanty, ORCID 0009-0002-1773-971X](https://orcid.org/0009-0002-1773-971X).
 
-> Mohanty, Om Pranab. (2026). *UQ-RUL: Uncertainty-aware remaining useful life prediction on C-MAPSS* (Version 1.0.0). GitHub. https://github.com/04pranab/UQ-RUL/releases/tag/v1.0.0
+### Recommended software citation
 
-Add the Zenodo DOI here after the archive has been created. No DOI is assigned by this repository itself.
+Mohanty, O. P. (2026). *UQ-RUL: Uncertainty-Aware Remaining Useful Life Prediction on NASA C-MAPSS* (Version 1.0.0) [Computer software]. GitHub. https://github.com/04pranab/UQ-RUL/releases/tag/v1.0.0
+
+### BibTeX
+
+```bibtex
+@software{mohanty_uq_rul_2026,
+  author       = {Mohanty, Om Pranab},
+  title        = {{UQ-RUL}: Uncertainty-Aware Remaining Useful Life Prediction on {NASA} {C-MAPSS}},
+  year         = {2026},
+  version      = {1.0.0},
+  date         = {2026-12-14},
+  url          = {https://github.com/04pranab/UQ-RUL/releases/tag/v1.0.0},
+  license      = {MIT},
+  author_orcid = {https://orcid.org/0009-0002-1773-971X},
+  type         = {Computer software}
+}
+```
+
+### DOI and archived citation
+
+The GitHub release is the versioned source-code release. Once the release has been archived through Zenodo, use the **version-specific Zenodo DOI** in formal publications and reference lists. The Zenodo concept DOI identifies the software across versions; the version DOI identifies the exact archived release. No DOI is stated here until Zenodo has minted it.
+
+If you use a later release, cite that release's version and DOI rather than citing v1.0.0. If you use the repository's moving default branch, include the access date and the commit hash in your methods or software references.
 
 ## Scope and license
 
