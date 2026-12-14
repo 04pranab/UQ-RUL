@@ -1,6 +1,6 @@
 # Results
 
-All results are from the executed notebooks (00–12). Test numbers use the official C-MAPSS test engines (one prediction per engine at its last observed cycle). Model selection was frozen on validation data before test predictions were evaluated.
+All results are from the recorded notebook experiments (00–12). Test metrics use the official C-MAPSS test engines, with one prediction per engine at its final observed cycle. Model selection was frozen using validation data before test predictions were evaluated. Unless a table explicitly reports repeated-seed results, model rows are single-run results; do not interpret every row as a multi-seed estimate or a statistically established ranking.
 
 ## 1. Preprocessing probes (validation-cut RMSE, gradient-boosting probe)
 
